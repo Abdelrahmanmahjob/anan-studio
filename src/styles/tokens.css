@@ -1,0 +1,167 @@
+/* ==========================================================================
+   ANAN STUDIO — DESIGN TOKENS
+   Single Source of Truth for all brand colors, typography, spacing, and motion.
+   ========================================================================== */
+
+:root {
+  /* ── Design.md Palette ── */
+  --color-brand-primary: #4edea3;
+  --color-brand-secondary: #c6c5cf;
+  --color-brand-accent: #10b981;
+  --color-brand-tertiary: #91db2a;
+
+  --color-carbon-base: #09090b;
+  --color-carbon-surface: #111113;
+  --color-carbon-elevated: #18181b;
+  --color-design-surface: #f4f0e7;
+  --color-design-surface-container: #ebe7de;
+  --color-design-on-surface: #1c1b1d;
+  --color-design-on-surface-variant: #4a4a4d;
+  --color-design-text-pure: #fafafa;
+  --color-design-text-muted: #a1a1aa;
+  --color-design-text-dim: #71717a;
+  --color-design-outline: #86948a;
+  --color-design-outline-variant: #3c4a42;
+  --color-design-border-hairline: #27272a;
+  --color-design-border-subtle: #3f3f46;
+
+  /* ── Home Hero Treatment ── */
+  --color-hero-accent: var(--color-brand-primary);
+  --color-hero-wordmark: var(--color-design-text-pure);
+  --color-hero-shade-start: rgba(9, 9, 11, 0.68);
+  --color-hero-shade-end: rgba(9, 9, 11, 0.16);
+  --color-hero-bottom-shade: rgba(9, 9, 11, 0.48);
+  --color-hero-glow: rgba(16, 185, 129, 0.18);
+  --color-header-scrolled-bg: rgba(244, 240, 231, 0.94);
+  --color-header-scrolled-text: #131315;
+  --color-image-overlay: rgba(9, 9, 11, 0.16);
+  --color-class-hero: #1b2921;
+  --color-detail-image-shade: rgba(9, 9, 11, 0.78);
+
+  /* ── Background Colors ── */
+  --color-background: var(--color-design-surface);
+  --color-background-secondary: var(--color-design-surface-container);
+  --color-background-dark: var(--color-carbon-base);
+  --color-background-dark-secondary: var(--color-carbon-surface);
+  --color-surface: #faf9f6;
+  --color-surface-elevated: #ffffff;
+
+  /* ── Text Colors ── */
+  --color-text-primary: var(--color-design-on-surface);
+  --color-text-secondary: var(--color-design-on-surface-variant);
+  --color-text-muted: var(--color-design-text-muted);
+  --color-text-on-dark: var(--color-design-text-pure);
+  --color-text-on-dark-secondary: var(--color-design-text-muted);
+
+  /* ── Border Colors ── */
+  --color-border: var(--color-design-border-hairline);
+  --color-border-subtle: var(--color-design-border-subtle);
+  --color-border-on-dark: var(--color-design-outline-variant);
+
+  /* ── Interactive Colors ── */
+  --color-button-primary-bg: var(--color-brand-primary);
+  --color-button-primary-text: #003824;
+  --color-button-secondary-bg: transparent;
+  --color-button-secondary-text: var(--color-text-primary);
+  --color-button-secondary-border: var(--color-border);
+  --color-hover: var(--color-brand-accent);
+  --color-focus-ring: var(--color-brand-primary);
+
+  /* ── Typography — Font Families ── */
+  --font-english: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-arabic: var(--font-noto-kufi), var(--font-inter), system-ui, sans-serif;
+  --font-display-en: "Space Grotesk", var(--font-inter), system-ui, sans-serif;
+  --font-design-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* ── Typography — Line Heights ──
+     Arabic requires more generous line heights to prevent
+     letter overlap and diacritics clipping.
+  */
+
+  /* English Line Heights */
+  --line-height-en-display: 1.05;
+  --line-height-en-heading: 1.15;
+  --line-height-en-subheading: 1.3;
+  --line-height-en-body: 1.6;
+  --line-height-en-caption: 1.4;
+
+  /* Arabic Line Heights — intentionally more generous */
+  --line-height-ar-display: 1.3;
+  --line-height-ar-heading: 1.4;
+  --line-height-ar-subheading: 1.5;
+  --line-height-ar-body: 1.8;
+  --line-height-ar-caption: 1.6;
+
+  /* ── Typography — Letter Spacing ── */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.05em;
+  --letter-spacing-wider: 0.1em;
+  --letter-spacing-widest: 0.15em;
+
+  /* ── Layout ── */
+  --container-max-width: 1440px;
+  --container-padding: 1rem;
+  --container-padding-lg: 2rem;
+
+  /* ── Section Spacing ── */
+  --section-spacing-sm: 4rem;
+  --section-spacing: 6rem;
+  --section-spacing-lg: 8rem;
+
+  /* ── Border Radius ── */
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.12);
+
+  /* ── Motion ── */
+  --motion-fast: 150ms;
+  --motion-normal: 300ms;
+  --motion-slow: 500ms;
+  --motion-slower: 800ms;
+  --motion-hero-reveal: 1.8s;
+  --motion-header-reveal: 0.7s;
+  --motion-label-reveal: 0.65s;
+  --motion-wordmark-reveal: 0.9s;
+  --motion-menu-reveal: 250ms;
+
+  /* ── Easing ── */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-Index Scale ── */
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-header: 300;
+  --z-overlay: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+}
+
+/* ── Responsive Container Padding ── */
+@media (min-width: 768px) {
+  :root {
+    --container-padding: 1.5rem;
+    --section-spacing-sm: 5rem;
+    --section-spacing: 8rem;
+    --section-spacing-lg: 10rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --container-padding: 2rem;
+    --section-spacing-sm: 6rem;
+    --section-spacing: 10rem;
+    --section-spacing-lg: 14rem;
+  }
+}

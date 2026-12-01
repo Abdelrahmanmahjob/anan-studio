@@ -1,0 +1,85 @@
+.quoteSection {
+  display: grid;
+  min-height: 38rem;
+  place-items: center;
+  padding: 5rem var(--container-padding) 6rem;
+  background: var(--color-background-dark);
+  color: var(--color-text-on-dark);
+}
+
+.quoteContent {
+  width: min(100%, 84rem);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: var(--color-brand-primary);
+  font-family: var(--font-display-en);
+  font-size: clamp(0.85rem, 1.45vw, 1.15rem);
+  letter-spacing: var(--letter-spacing-widest);
+  line-height: var(--line-height-en-caption);
+  text-transform: uppercase;
+}
+
+.quoteHeading {
+  display: grid;
+  gap: 0.2em;
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.55rem, 3.55vw, 3.15rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: 1.55;
+  text-transform: uppercase;
+}
+
+.quoteLine {
+  display: block;
+}
+
+.inlineImage {
+  position: relative;
+  display: inline-block;
+  width: clamp(6rem, 12vw, 10rem);
+  height: clamp(2.6rem, 5.4vw, 4.5rem);
+  margin-inline: 0.42em;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  vertical-align: -0.16em;
+}
+
+.inlineImage img {
+  object-fit: cover;
+}
+
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .quoteHeading {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-display);
+}
+
+html[dir="rtl"] .quoteHeading {
+  font-size: clamp(1.35rem, 3vw, 2.6rem);
+}
+
+@media (max-width: 700px) {
+  .quoteSection {
+    min-height: auto;
+    padding-block: 5rem;
+  }
+
+  .quoteHeading {
+    gap: 0.45em;
+    font-size: clamp(1.25rem, 5vw, 2rem);
+    letter-spacing: var(--letter-spacing-wide);
+    line-height: 1.65;
+  }
+
+  .inlineImage {
+    width: 5.5rem;
+    height: 2.6rem;
+  }
+}

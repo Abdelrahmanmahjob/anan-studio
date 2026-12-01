@@ -1,0 +1,421 @@
+.classDetailPage {
+  flex: 1;
+  background: var(--color-background);
+}
+
+.heroIntro {
+  display: grid;
+  box-sizing: border-box;
+  min-height: clamp(540px, 48vw, 660px);
+  place-items: center;
+  padding: 8.5rem var(--container-padding) 19rem;
+  background: var(--color-class-hero);
+  color: var(--color-text-on-dark);
+}
+
+.heroCopy {
+  width: min(100%, 880px);
+  text-align: center;
+}
+
+.heroCopy h1,
+.scheduleSection h2,
+.benefitsSection h2,
+.audienceSection h2 {
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.sampleBadge {
+  display: inline-flex;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-design-outline-variant);
+  border-radius: var(--radius-full);
+  color: var(--color-text-on-dark-secondary);
+  font-size: 0.78rem;
+  line-height: var(--line-height-en-caption);
+}
+
+.heroCopy p {
+  max-width: 820px;
+  margin: 0.55rem auto 2rem;
+  color: var(--color-text-on-dark);
+  font-size: 1rem;
+  line-height: var(--line-height-en-body);
+}
+
+.bookButton {
+  display: inline-flex;
+  min-height: 3.6rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 2.1rem;
+  border-radius: var(--radius-full);
+  background: var(--color-brand-primary);
+  color: var(--color-button-primary-text);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform var(--motion-normal) var(--ease-out),
+    box-shadow var(--motion-normal) var(--ease-out);
+}
+
+.bookButton:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.heroImage {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: calc(100% - 2 * var(--container-padding));
+  min-height: clamp(350px, 45vw, 500px);
+  align-items: flex-end;
+  margin: -265px auto -4.5rem;
+  border-radius: 5rem;
+  background-color: var(--color-background-dark-secondary);
+  background-position: center 53%;
+  background-size: cover;
+  color: var(--color-text-on-dark);
+  overflow: hidden;
+}
+
+.heroMeta {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 2rem 2rem 2.5rem;
+  text-align: center;
+}
+
+.heroMeta dt {
+  margin-bottom: 0.25rem;
+  color: var(--color-brand-primary);
+  font-family: var(--font-display-en);
+  font-size: clamp(0.9rem, 1.5vw, 1.25rem);
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.heroMeta dd {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.pendingText,
+.pendingNote {
+  color: var(--color-text-secondary);
+}
+
+.heroMeta .pendingText {
+  color: var(--color-text-on-dark-secondary);
+  font-size: 0.76rem;
+}
+
+.scheduleSection,
+.benefitsSection,
+.aboutSection,
+.audienceSection {
+  padding-inline: var(--container-padding);
+}
+
+.scheduleSection {
+  padding-top: 8.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.sectionHeadingRow {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  margin-bottom: 1.2rem;
+}
+
+.scheduleSection h2,
+.benefitsSection h2,
+.audienceSection h2 {
+  color: var(--color-text-primary);
+  font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+}
+
+.sectionHeadingRow h2 {
+  font-size: clamp(1.55rem, 3.2vw, 2.35rem);
+}
+
+.textLink {
+  border-bottom: 1px solid currentColor;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  letter-spacing: var(--letter-spacing-wider);
+  text-transform: uppercase;
+}
+
+.scheduleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 305px));
+  gap: 0.85rem;
+}
+
+.scheduleCard {
+  min-height: 148px;
+  padding: 1.1rem;
+  border-radius: 2.5rem;
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.scheduleDay {
+  margin: 0 0 0.2rem;
+  font-size: 0.95rem;
+  letter-spacing: var(--letter-spacing-wider);
+  text-transform: uppercase;
+}
+
+.scheduleTime {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display-en);
+  font-size: 1.75rem;
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.levelPill {
+  display: inline-block;
+  padding: 0.1rem 0.7rem;
+  border-radius: var(--radius-full);
+  background: var(--color-background-secondary);
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}
+
+.pendingNote {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.benefitsSection {
+  padding-top: 4.5rem;
+  padding-bottom: 6rem;
+}
+
+.benefitsSection h2,
+.audienceSection h2 {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.benefitGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.benefitCard {
+  min-height: 220px;
+  padding: 1.8rem;
+  border-radius: 4rem 0.2rem 4rem 0.2rem;
+  background: var(--color-surface);
+}
+
+.benefitCard:nth-child(even) {
+  border-radius: 4rem;
+}
+
+.benefitIcon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.benefitCard h3 {
+  margin: 1rem 0 0.3rem;
+  font-family: var(--font-display-en);
+  font-size: 1.08rem;
+  font-weight: 500;
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.benefitCard p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 0.94rem;
+  line-height: var(--line-height-en-body);
+}
+
+.aboutSection {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.55fr) 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding-block: 8.5rem;
+}
+
+.aboutSection h2 {
+  max-width: 280px;
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.aboutSection p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-en-body);
+}
+
+.audienceSection {
+  padding-top: 4.5rem;
+  padding-bottom: 7rem;
+  background: var(--color-class-hero);
+  color: var(--color-text-on-dark);
+}
+
+.audienceSection h2 {
+  color: var(--color-text-on-dark);
+}
+
+.audienceGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  min-height: 470px;
+  align-items: center;
+  gap: 1rem;
+}
+
+.audienceCard {
+  display: flex;
+  min-height: 300px;
+  align-items: flex-end;
+  padding: 1.25rem;
+  border-radius: 4rem 4rem 0.3rem 4rem;
+  background-color: var(--color-background-dark-secondary);
+  background-position: center;
+  background-size: cover;
+  color: var(--color-text-on-dark);
+}
+
+.audienceCard:nth-child(even) {
+  min-height: 365px;
+  border-radius: 4rem 0.3rem 4rem 4rem;
+}
+
+.audienceCard p {
+  margin: 0;
+  max-width: 22ch;
+  font-size: 0.95rem;
+  line-height: var(--line-height-en-body);
+}
+
+html[dir="rtl"] .heroCopy h1,
+html[dir="rtl"] .scheduleSection h2,
+html[dir="rtl"] .benefitsSection h2,
+html[dir="rtl"] .aboutSection h2,
+html[dir="rtl"] .audienceSection h2 {
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-heading);
+}
+
+html[dir="rtl"] .heroCopy p,
+html[dir="rtl"] .aboutSection p,
+html[dir="rtl"] .benefitCard p {
+  line-height: var(--line-height-ar-body);
+}
+
+@media (min-width: 1500px) {
+  .heroImage,
+  .scheduleSection,
+  .benefitsSection,
+  .aboutSection,
+  .audienceSection {
+    padding-inline: max(
+      var(--container-padding),
+      calc((100vw - var(--container-max-width)) / 2)
+    );
+  }
+  .heroImage {
+    width: min(calc(100% - 4rem), var(--container-max-width));
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .heroMeta {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 1.2rem;
+  }
+  .benefitGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .audienceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .heroIntro {
+    min-height: 570px;
+    padding-top: 8rem;
+    padding-bottom: 13rem;
+  }
+  .heroCopy h1 {
+    font-size: clamp(1.8rem, 9vw, 2.5rem);
+  }
+  .heroImage {
+    width: calc(100% - 1.5rem);
+    min-height: 540px;
+    margin-top: -170px;
+    border-radius: 2.5rem;
+    background-position: 60% center;
+  }
+  .heroMeta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 0.5rem;
+    padding: 1rem 0.8rem 1.5rem;
+  }
+  .heroMeta > div:last-child {
+    grid-column: 1 / -1;
+  }
+  .scheduleSection {
+    padding-top: 7rem;
+  }
+  .sectionHeadingRow {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .scheduleGrid {
+    grid-template-columns: 1fr;
+  }
+  .benefitGrid {
+    grid-template-columns: 1fr;
+  }
+  .benefitCard {
+    min-height: auto;
+  }
+  .aboutSection {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .audienceGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.65rem;
+  }
+  .audienceCard,
+  .audienceCard:nth-child(even) {
+    min-height: 250px;
+    padding: 0.8rem;
+    border-radius: 2rem 2rem 0.2rem 2rem;
+  }
+}

@@ -1,0 +1,299 @@
+.scheduleSection {
+  padding: 6rem var(--container-padding) 7rem;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.scheduleIntro {
+  width: min(100%, 62rem);
+  margin: 0 auto 1.6rem;
+}
+
+.dummyLabel {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  color: var(--color-brand-accent);
+  font-family: var(--font-design-mono);
+  font-size: 0.72rem;
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.scheduleIntro h2 {
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.scheduleIntro p {
+  margin: 0.6rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+}
+
+.dayTabs {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  gap: 0.15rem;
+  margin: 0 auto 2rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+}
+
+.dayTab {
+  min-width: 5.2rem;
+  min-height: 3rem;
+  padding: 0.4rem 1.15rem;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  font: inherit;
+  transition:
+    background-color var(--motion-normal) var(--ease-out),
+    color var(--motion-normal) var(--ease-out);
+}
+
+.dayTab:hover {
+  color: var(--color-text-primary);
+}
+
+.activeDayTab {
+  background: var(--color-background-secondary);
+  color: var(--color-text-primary);
+}
+
+.fullDay {
+  display: none;
+}
+
+.scheduleCards {
+  display: grid;
+  width: min(100%, 90rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 auto;
+  text-align: start;
+}
+
+.scheduleCard {
+  display: flex;
+  min-width: 0;
+  min-height: 12rem;
+  align-items: center;
+  gap: 1rem;
+  padding-inline-end: 1.5rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.classPhoto {
+  position: relative;
+  flex: 0 0 42%;
+  align-self: stretch;
+  min-height: 12rem;
+  overflow: hidden;
+}
+
+.classPhoto img {
+  object-fit: cover;
+  transition: transform var(--motion-slow) var(--ease-out);
+}
+
+.scheduleCard:hover .classPhoto img {
+  transform: scale(1.04);
+}
+
+.classInfo {
+  min-width: 0;
+  padding-block: 1rem;
+}
+
+.classTime,
+.classInfo h3 {
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.05rem, 1.55vw, 1.4rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.classInfo h3 {
+  margin-top: 0.2rem;
+}
+
+.instructor {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.3rem;
+  color: var(--color-text-secondary);
+}
+
+.instructorPhoto {
+  position: relative;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 2.5rem;
+  border-radius: var(--radius-full);
+  background: var(--color-background-secondary);
+  overflow: hidden;
+}
+
+.instructorPhoto img {
+  object-fit: cover;
+}
+
+.instructorName {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.instructorLabel {
+  font-size: 0.75rem;
+}
+
+.activeDayText {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.fullScheduleButton {
+  display: inline-flex;
+  min-height: 3.7rem;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  border-radius: var(--radius-full);
+  background: var(--color-background-dark-secondary);
+  color: var(--color-text-on-dark);
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    background-color var(--motion-normal) var(--ease-out),
+    transform var(--motion-normal) var(--ease-out);
+}
+
+.fullScheduleButton:hover {
+  transform: translateY(-2px);
+  background: var(--color-carbon-base);
+}
+
+html[dir="rtl"] .scheduleIntro h2,
+html[dir="rtl"] .classTime,
+html[dir="rtl"] .classInfo h3 {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-heading);
+}
+
+html[dir="rtl"] .scheduleIntro p,
+html[dir="rtl"] .instructorName {
+  line-height: var(--line-height-ar-body);
+}
+
+@media (max-width: 1050px) {
+  .scheduleCards {
+    grid-template-columns: 1fr;
+    max-width: 44rem;
+  }
+
+  .scheduleCard {
+    min-height: 11rem;
+  }
+  .classPhoto {
+    min-height: 11rem;
+    flex-basis: 36%;
+  }
+}
+@media (min-width: 1200px) {
+  .classPhoto {
+    border-radius: 113px;
+    border-end-end-radius: 5px;
+  }
+}
+@media (max-width: 700px) {
+  .scheduleSection {
+    padding-block: 5rem;
+  }
+  .scheduleIntro h2 {
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
+  }
+  .dayTabs {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0.15rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+  }
+  .dayTabs::-webkit-scrollbar {
+    display: none;
+  }
+  .dayTab {
+    flex: 0 0 auto;
+    min-width: max-content;
+    min-height: 2.75rem;
+    padding-inline: 0.85rem;
+    font-size: 0.82rem;
+    scroll-snap-align: start;
+    white-space: nowrap;
+  }
+  .shortDay {
+    display: none;
+  }
+  .fullDay {
+    display: inline;
+  }
+  .scheduleCard {
+    min-height: 9.25rem;
+    gap: 0.8rem;
+    padding-inline-end: 0.8rem;
+  }
+  .classPhoto {
+    min-height: 9.25rem;
+    flex-basis: 40%;
+  }
+  .classTime,
+  .classInfo h3 {
+    font-size: 1.05rem;
+  }
+  .instructor {
+    margin-top: 0.75rem;
+  }
+  .instructorPhoto {
+    width: 2rem;
+    height: 2rem;
+    flex-basis: 2rem;
+  }
+  .instructorName {
+    font-size: 0.8rem;
+  }
+}

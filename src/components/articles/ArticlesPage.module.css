@@ -1,0 +1,291 @@
+.page,
+.detailPage {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.listing {
+  width: min(100%, 82rem);
+  margin-inline: auto;
+  padding: clamp(7rem, 10vw, 9rem) var(--container-padding)
+    clamp(4rem, 7vw, 6rem);
+}
+
+.listingHeader {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.listingHeader p,
+.sampleNotice {
+  margin: 0 0 0.55rem;
+  color: var(--color-brand-accent);
+  font-family: var(--font-design-mono);
+  font-size: 0.68rem;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-caption);
+  text-transform: uppercase;
+}
+
+.listingHeader h1 {
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.15rem, 2.2vw, 1.75rem) 0.85rem;
+}
+
+.card {
+  min-width: 0;
+  text-align: center;
+}
+
+.cardLink {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardImage {
+  position: relative;
+  aspect-ratio: 1.38;
+  overflow: hidden;
+  background: var(--color-background-secondary);
+  border-start-start-radius: 4.5rem;
+  border-end-end-radius: 4.5rem;
+}
+
+.card:nth-child(3n + 2) .cardImage {
+  border-radius: 4.5rem 4.5rem 0 4.5rem;
+}
+
+.cardImage img {
+  object-fit: cover;
+  transition: transform var(--motion-slow) var(--ease-out);
+}
+
+.cardLink:hover .cardImage img,
+.cardLink:focus-visible .cardImage img {
+  transform: scale(1.035);
+}
+
+.cardMeta {
+  display: flex;
+  min-height: 2.1rem;
+  align-items: end;
+  justify-content: center;
+  gap: 0.45rem;
+  padding-block: 0.55rem 0.2rem;
+  color: var(--color-text-secondary);
+  font-family: var(--font-design-mono);
+  font-size: 0.63rem;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-caption);
+  text-transform: uppercase;
+}
+
+.card h2 {
+  max-width: 25rem;
+  margin: 0 auto;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.1rem, 1.75vw, 1.45rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: var(--line-height-en-heading);
+}
+
+.cardLink:hover h2 {
+  color: var(--color-brand-accent);
+}
+
+.page:dir(rtl) .listingHeader h1,
+.page:dir(rtl) .card h2,
+.detailPage:dir(rtl) .detailContent h1,
+.detailPage:dir(rtl) .articleBody h2 {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-heading);
+}
+
+.page:dir(rtl) .listingHeader p,
+.page:dir(rtl) .cardMeta,
+.detailPage:dir(rtl) .sampleNotice,
+.detailPage:dir(rtl) .detailMeta {
+  line-height: var(--line-height-ar-caption);
+}
+
+.detailHero {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  align-items: end;
+  overflow: hidden;
+  padding: 8rem max(var(--container-padding), calc((100vw - 78rem) / 2)) 4rem;
+  background: var(--color-class-hero);
+  color: var(--color-text-on-dark);
+  isolation: isolate;
+}
+
+.detailHero > img {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detailShade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, var(--color-hero-shade-start), transparent 90%),
+    linear-gradient(0deg, var(--color-hero-bottom-shade), transparent 75%);
+}
+
+.detailContent {
+  width: min(100%, 62rem);
+  margin-inline: auto;
+}
+
+.backLink,
+.returnLink {
+  display: inline-flex;
+  color: inherit;
+  font-size: 0.9rem;
+  text-decoration-color: var(--color-brand-primary);
+  text-underline-offset: 0.3em;
+}
+
+.sampleNotice {
+  margin-top: 2rem;
+  color: var(--color-brand-primary);
+}
+
+.detailMeta {
+  display: flex;
+  gap: 0.5rem;
+  color: var(--color-text-on-dark-secondary);
+  font-family: var(--font-design-mono);
+  font-size: 0.72rem;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-caption);
+  text-transform: uppercase;
+}
+
+.detailContent h1 {
+  max-width: 58rem;
+  margin: 0.75rem 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(2.25rem, 6vw, 5rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-heading);
+}
+
+.detailExcerpt {
+  max-width: 44rem;
+  margin: 0;
+  color: var(--color-text-on-dark);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: var(--line-height-en-body);
+}
+
+.articleBody {
+  width: min(calc(100% - 2 * var(--container-padding)), 48rem);
+  margin-inline: auto;
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.articleBody section + section {
+  margin-top: 2.25rem;
+}
+
+.articleBody h2 {
+  margin: 0 0 0.7rem;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  font-weight: 400;
+  line-height: var(--line-height-en-heading);
+}
+
+.articleBody p {
+  margin: 0.65rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  line-height: var(--line-height-en-body);
+}
+
+.returnLink {
+  margin-top: 2.5rem;
+  border-radius: var(--radius-full);
+  background: var(--color-class-hero);
+  padding: 0.8rem 1.25rem;
+  color: var(--color-text-on-dark);
+  text-decoration: none;
+}
+
+.returnLink:hover {
+  background: var(--color-brand-accent);
+}
+
+.detailPage:dir(rtl) .detailExcerpt,
+.detailPage:dir(rtl) .articleBody p {
+  line-height: var(--line-height-ar-body);
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detailHero {
+    min-height: 38rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .listing {
+    padding-block-start: 6.5rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cardImage {
+    aspect-ratio: 1.4;
+    border-start-start-radius: 3.5rem;
+    border-end-end-radius: 3.5rem;
+  }
+
+  .card:nth-child(3n + 2) .cardImage {
+    border-radius: 3.5rem 3.5rem 0 3.5rem;
+  }
+
+  .detailHero {
+    min-height: 36rem;
+    padding: 7rem 1.25rem 2.5rem;
+  }
+
+  .detailContent h1 {
+    font-size: clamp(2rem, 10vw, 3rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardImage img {
+    transition: none;
+  }
+}

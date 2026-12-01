@@ -1,0 +1,142 @@
+/* ==========================================================================
+   ANAN STUDIO — GLOBAL STYLES
+   ========================================================================== */
+
+/* ── Tailwind CSS v4 ── */
+@import "tailwindcss";
+
+/* ── Design Tokens — Single Source of Truth ── */
+@import "../styles/tokens.css";
+
+/* ── Tailwind Theme Integration ──
+   Maps CSS custom properties from tokens.css to Tailwind utility classes.
+   This ensures Tailwind classes consume the centralized tokens,
+   rather than becoming a separate source of color values.
+*/
+@theme inline {
+  /* Colors */
+  --color-brand-primary: var(--color-brand-primary);
+  --color-brand-secondary: var(--color-brand-secondary);
+  --color-brand-accent: var(--color-brand-accent);
+  --color-primary: var(--color-brand-primary);
+  --color-on-primary: var(--color-button-primary-text);
+  --color-primary-container: var(--color-brand-accent);
+  --color-tertiary: var(--color-brand-tertiary);
+  --color-on-surface: var(--color-design-on-surface);
+  --color-on-surface-variant: var(--color-design-on-surface-variant);
+  --color-outline: var(--color-design-outline);
+  --color-outline-variant: var(--color-design-outline-variant);
+  --color-text-dim: var(--color-design-text-dim);
+
+  --color-bg: var(--color-background);
+  --color-bg-secondary: var(--color-background-secondary);
+  --color-bg-dark: var(--color-background-dark);
+  --color-bg-dark-secondary: var(--color-background-dark-secondary);
+  --color-surface: var(--color-surface);
+  --color-surface-elevated: var(--color-surface-elevated);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-on-dark: var(--color-text-on-dark);
+  --color-text-on-dark-secondary: var(--color-text-on-dark-secondary);
+
+  --color-border: var(--color-border);
+  --color-border-subtle: var(--color-border-subtle);
+  --color-border-on-dark: var(--color-border-on-dark);
+
+  /* Fonts */
+  --font-sans: var(--font-english);
+  --font-arabic: var(--font-arabic);
+  --font-display: var(--font-display-en);
+  --font-mono: var(--font-design-mono);
+
+  /* Shadows */
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  /* Border Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+}
+
+/* ── Base Styles ── */
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-english);
+  line-height: var(--line-height-en-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+/* ── Arabic Typography ──
+   When the page is in Arabic (dir="rtl"), apply Arabic-specific
+   font family and line heights to prevent letter overlap.
+*/
+html[dir="rtl"] body {
+  font-family: var(--font-arabic);
+  line-height: var(--line-height-ar-body);
+}
+
+/* ── Arabic-Specific Heading Line Heights ── */
+html[dir="rtl"] h1 {
+  line-height: var(--line-height-ar-display);
+}
+
+html[dir="rtl"] h2 {
+  line-height: var(--line-height-ar-heading);
+}
+
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
+  line-height: var(--line-height-ar-subheading);
+}
+
+html[dir="rtl"] h5,
+html[dir="rtl"] h6 {
+  line-height: var(--line-height-ar-caption);
+}
+
+/* ── Selection ── */
+::selection {
+  background-color: var(--color-brand-primary);
+  color: var(--color-background-dark);
+}
+
+/* ── Focus Styles ── */
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Images ── */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

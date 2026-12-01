@@ -1,0 +1,128 @@
+.ctaSection {
+  padding: var(--section-spacing-sm) var(--container-padding);
+  background: var(--color-background);
+}
+
+.ctaFrame {
+  position: relative;
+  display: flex;
+  width: min(100%, var(--container-max-width));
+  min-height: clamp(25rem, 40vw, 38rem);
+  align-items: end;
+  overflow: hidden;
+  margin-inline: auto;
+  border-radius: clamp(2rem, 7vw, 6rem);
+  background: var(--color-class-hero);
+  color: var(--color-text-on-dark);
+}
+
+.ctaImage,
+.ctaScrim {
+  position: absolute;
+  inset: 0;
+}
+
+.ctaImage {
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.ctaScrim {
+  background: linear-gradient(
+    90deg,
+    var(--color-hero-shade-start),
+    var(--color-detail-image-shade)
+  );
+}
+
+.noImage .ctaScrim {
+  opacity: 0;
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 68rem);
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.ctaContent h2 {
+  max-width: 58rem;
+  margin: 0;
+  color: var(--color-text-on-dark);
+  font-family: var(--font-display-en);
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.ctaContent p {
+  max-width: 58rem;
+  margin: 0.8rem 0 2rem;
+  color: var(--color-text-on-dark);
+}
+
+.ctaButton {
+  display: inline-flex;
+  min-height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-full);
+  background: var(--color-button-primary-bg);
+  color: var(--color-button-primary-text);
+  font-weight: 600;
+  text-decoration: none;
+  transition: box-shadow var(--motion-normal) var(--ease-out);
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.ctaSection:dir(rtl) .ctaContent h2,
+.ctaSection:dir(rtl) .ctaButton {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-heading);
+}
+
+.ctaSection:dir(rtl) .ctaContent p {
+  line-height: var(--line-height-ar-body);
+}
+
+.ctaSection:dir(rtl) .ctaButton svg {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 800px) {
+  .ctaFrame {
+    min-height: 29rem;
+  }
+
+  .ctaImage {
+    object-position: 58% center;
+  }
+
+  .ctaScrim {
+    background: linear-gradient(
+      0deg,
+      var(--color-detail-image-shade),
+      var(--color-hero-shade-start)
+    );
+  }
+
+  .ctaContent {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ctaButton {
+    transition: none;
+  }
+}

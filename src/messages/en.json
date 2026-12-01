@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "title": "Anan Studio — Premium Pilates & Wellness",
+    "description": "Experience premium Pilates and wellness at Anan Studio. Discover our classes, expert instructors, and a mindful approach to movement, strength, and balance."
+  },
+  "nav": {
+    "home": "Home",
+    "classes": "Classes",
+    "about": "About",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "articles": "Articles",
+    "bookClass": "Book a Class",
+    "joinNow": "Join Now"
+  },
+  "home": {
+    "hero": {
+      "subtitle": "Premium Pilates & Wellness Studio",
+      "title": "Move with Purpose",
+      "description": "Discover the art of mindful movement. Strengthen your body, calm your mind, and transform your practice at Anan Studio.",
+      "cta": "Explore Classes",
+      "ctaSecondary": "Learn More",
+      "labelOne": "Reformer Pilates",
+      "labelTwo": "Yoga",
+      "labelThree": "Mindful Movement"
+    },
+    "classes": {
+      "title": "Find Your Practice",
+      "description": "Five thoughtfully designed classes for every body and every stage of your wellness journey.",
+      "reformer": "Reformer Pilates",
+      "breathwork": "Breathwork",
+      "mat": "Mat Pilates",
+      "yoga": "Yoga Flow",
+      "private": "Private Sessions"
+    },
+    "quote": {
+      "eyebrow": "Mindful Movement",
+      "lineOne": "Every class is designed to help",
+      "lineTwo": "you move with intention",
+      "lineTwoEnd": ",",
+      "lineThree": "build lasting strength, and find",
+      "lineFourBefore": "balance",
+      "lineFourAfter": " beyond the studio."
+    },
+    "schedule": {
+      "title": "Find a Time That Fits Your Day",
+      "description": "Morning, afternoon, and evening classes designed to fit seamlessly into your routine.",
+      "dummyLabel": "Sample schedule — dummy data",
+      "viewFullSchedule": "View Full Schedule",
+      "instructorLabel": "with",
+      "navigationLabel": "Choose a day to view classes"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "A few helpful notes before you begin your practice.",
+      "dummyLabel": "Sample FAQ copy — dummy content",
+      "questionOne": "What should I bring to my first class?",
+      "answerOne": "Wear comfortable clothing that lets you move freely. Any studio equipment needed for class will be provided during your session.",
+      "questionTwo": "Do I need Pilates experience?",
+      "answerTwo": "No previous experience is needed for beginner-friendly sessions. Choose a class that matches your comfort and experience level.",
+      "questionThree": "How do I book a class?",
+      "answerThree": "Use the Book a Class link to contact the studio and ask about available sessions and booking options.",
+      "questionFour": "What should I wear?",
+      "answerFour": "Choose comfortable, fitted activewear that allows your instructor to see your alignment and movement clearly."
+    },
+    "globalCta": {
+      "title": "Ready to Begin Your Practice?",
+      "description": "Join a welcoming studio designed to help you move with confidence, build strength, and create lasting wellbeing."
+    }
+  },
+  "footer": {
+    "tagline": "A welcoming space for mindful movement, strength, and balance.",
+    "navigationLabel": "Website links",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "language": {
+    "switchTo": "العربية",
+    "current": "English"
+  }
+}

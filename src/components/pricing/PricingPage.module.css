@@ -1,0 +1,298 @@
+.page {
+  overflow: clip;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.plansSection {
+  padding: clamp(7rem, 12vw, 10rem) var(--container-padding)
+    clamp(3.5rem, 6vw, 5rem);
+}
+
+.plansInner {
+  width: min(100%, 76rem);
+  margin-inline: auto;
+}
+
+.heading {
+  max-width: 58rem;
+  margin: 0 auto clamp(2rem, 4vw, 3.2rem);
+  text-align: center;
+}
+
+.sampleLabel {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-brand-accent);
+  font-family: var(--font-design-mono);
+  font-size: 0.68rem;
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.heading h1 {
+  max-width: 54rem;
+  margin: 0 auto;
+  font-family: var(--font-display-en);
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.heading > p {
+  margin: 0.75rem auto 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(0.9rem, 1.25vw, 1.05rem);
+  line-height: var(--line-height-en-body);
+}
+
+.plansGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.planCard {
+  display: flex;
+  min-height: clamp(15rem, 23vw, 19rem);
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(1.35rem, 2.6vw, 2.5rem);
+  border-start-start-radius: 4rem;
+  border-end-end-radius: 4rem;
+  background: var(--color-background-secondary);
+  text-align: center;
+}
+
+.planCard:nth-child(2) {
+  border-radius: 0 4rem 0 4rem;
+}
+
+.featured {
+  background: var(--color-class-hero);
+  color: var(--color-text-on-dark);
+}
+
+.planCategory {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.68rem;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-caption);
+  text-transform: uppercase;
+}
+
+.planCopy h2 {
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  font-weight: 400;
+  line-height: var(--line-height-en-heading);
+}
+
+.planCopy > p {
+  max-width: 24rem;
+  margin: 0.75rem auto 0;
+  color: var(--color-text-secondary);
+  font-size: 0.88rem;
+  line-height: var(--line-height-en-body);
+}
+
+.featured .planCopy > p {
+  color: var(--color-text-on-dark-secondary);
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.3rem;
+  margin: 1.5rem 0 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+  line-height: var(--line-height-en-heading);
+  white-space: nowrap;
+}
+
+.currency,
+.suffix {
+  font-family: var(--font-english);
+  font-size: 0.55em;
+}
+
+.includedSection {
+  position: relative;
+  display: grid;
+  min-height: clamp(24rem, 44vw, 37rem);
+  place-items: center;
+  overflow: hidden;
+  padding: clamp(3rem, 7vw, 5rem) var(--container-padding);
+  isolation: isolate;
+}
+
+.backdrop,
+.backdropShade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.backdrop {
+  object-fit: cover;
+  filter: blur(8px) brightness(0.68);
+  transform: scale(1.04);
+}
+
+.includedCard {
+  display: grid;
+  width: min(100%, 54rem);
+  min-height: 21rem;
+  grid-template-columns: 1fr 0.9fr;
+  overflow: hidden;
+  padding: 0.65rem;
+  border-start-start-radius: 3.5rem;
+  border-end-end-radius: 3.5rem;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.includedCopy {
+  align-self: center;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.includedCopy h2 {
+  max-width: 20rem;
+  margin: 0 0 1rem;
+  font-family: var(--font-display-en);
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wide);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.includedCopy ul {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding-inline-start: 1rem;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  line-height: var(--line-height-en-body);
+}
+
+.includedCopy li::marker {
+  color: var(--color-brand-accent);
+}
+
+.includedPhoto {
+  position: relative;
+  min-height: 19rem;
+  overflow: hidden;
+  border-start-start-radius: 3rem;
+  border-end-end-radius: 3rem;
+  background: var(--color-background-secondary);
+}
+
+.includedPhoto img {
+  object-fit: cover;
+}
+
+.page:dir(rtl) .heading h1,
+.page:dir(rtl) .planCopy h2,
+.page:dir(rtl) .price,
+.page:dir(rtl) .includedCopy h2 {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-heading);
+}
+
+.page:dir(rtl) .heading > p,
+.page:dir(rtl) .planCopy > p,
+.page:dir(rtl) .includedCopy ul {
+  line-height: var(--line-height-ar-body);
+}
+
+.page:dir(rtl) .sampleLabel,
+.page:dir(rtl) .planCategory {
+  line-height: var(--line-height-ar-caption);
+}
+
+.page:dir(rtl) .currency,
+.page:dir(rtl) .suffix {
+  font-family: var(--font-arabic);
+}
+
+@media (max-width: 800px) {
+  .plansGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .planCard,
+  .planCard:nth-child(2) {
+    min-height: 13rem;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 3rem 0 3rem 3rem;
+    text-align: start;
+  }
+
+  .planCopy > p {
+    margin-inline: 0;
+  }
+
+  .price {
+    margin: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .plansSection {
+    padding-block-start: 6.5rem;
+  }
+
+  .planCard,
+  .planCard:nth-child(2) {
+    min-height: 12rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    padding: 1.5rem;
+  }
+
+  .planCard .price {
+    justify-content: flex-start;
+  }
+
+  .includedSection {
+    min-height: auto;
+    padding: 3rem 1rem;
+  }
+
+  .includedCard {
+    grid-template-columns: 1fr;
+    border-radius: 2.5rem 0 2.5rem 2.5rem;
+  }
+
+  .includedPhoto {
+    min-height: 15rem;
+    grid-row: 1;
+    border-radius: 2rem 0 2rem 2rem;
+  }
+
+  .includedCopy {
+    padding: 1.3rem 1rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop {
+    filter: brightness(0.68);
+  }
+}

@@ -1,0 +1,202 @@
+.classesSection {
+  padding: 7rem var(--container-padding) 3rem;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.classesIntro {
+  width: min(100%, 60rem);
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+.classesIntro h2 {
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(2rem, 3.3vw, 3.25rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.classesIntro p {
+  margin: 0.75rem 0 0;
+  color: var(--color-design-on-surface-variant);
+  font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+}
+
+.classGrid {
+  display: grid;
+  width: min(100%, 90rem);
+  min-height: min(52vw, 48rem);
+  grid-template-columns: 1.25fr 1fr 0.75fr;
+  grid-template-rows: minmax(16rem, 0.88fr) minmax(16rem, 1.12fr);
+  gap: 1rem;
+  margin-inline: auto;
+}
+
+.classCard {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  min-width: 0;
+  isolation: isolate;
+  background: var(--color-carbon-elevated);
+  color: var(--color-design-text-pure);
+  text-decoration: none;
+}
+
+.classCard::before,
+.classScrim {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.classCard::before {
+  background-position: center;
+  background-size: cover;
+  content: "";
+  transition: transform var(--motion-slow) var(--ease-out);
+}
+
+.classCard:hover::before,
+.classCard:focus-visible::before {
+  transform: scale(1.045);
+}
+
+.classCard1 {
+  grid-area: 1 / 1 / 3 / 2;
+  border-radius: 5rem 0 5rem 5rem;
+}
+
+.classCard1::before {
+  background-image: url("/images/classes/reformer-pilates.webp");
+}
+
+.classCard2 {
+  grid-area: 1 / 2 / 2 / 3;
+  border-radius: 0 5rem 5rem 5rem;
+}
+
+.classCard2::before {
+  background-image: url("/images/classes/breathwork.webp");
+}
+
+.classCard3 {
+  grid-area: 1 / 3 / 2 / 4;
+  border-radius: 5rem 0 5rem 5rem;
+}
+
+.classCard3::before {
+  background-image: url("/images/classes/mat-pilates.webp");
+}
+
+.classCard4 {
+  grid-area: 2 / 2 / 3 / 3;
+  border-radius: 5rem 5rem 0 5rem;
+}
+
+.classCard4::before {
+  background-image: url("/images/classes/yoga-flow.webp");
+}
+
+.classCard5 {
+  grid-area: 2 / 3 / 3 / 4;
+  border-radius: 5rem 5rem 5rem 0;
+}
+
+.classCard5::before {
+  background-image: url("/images/classes/private-sessions.webp");
+}
+
+.classScrim {
+  background: linear-gradient(180deg, var(--color-image-overlay), transparent 48%, var(--color-hero-bottom-shade));
+}
+
+.className {
+  position: absolute;
+  inset-block-start: 1.25rem;
+  inset-inline-end: 1.4rem;
+  font-family: var(--font-display-en);
+  font-size: clamp(1rem, 1.55vw, 1.5rem);
+  font-weight: 500;
+  line-height: var(--line-height-en-heading);
+  text-shadow: 0 1px 12px var(--color-carbon-base);
+}
+
+.classCard2 .className,
+.classCard5 .className {
+  inset-inline: 1.4rem auto;
+}
+
+.classCard4 .className,
+.classCard5 .className {
+  inset-block: auto 1.25rem;
+}
+
+html[dir="rtl"] .classesIntro h2,
+html[dir="rtl"] .className {
+  font-family: var(--font-arabic);
+  line-height: var(--line-height-ar-heading);
+  letter-spacing: 0;
+}
+
+@media (max-width: 980px) {
+  .classGrid {
+    min-height: 44rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, minmax(14rem, 1fr));
+  }
+
+  .classCard1 { grid-area: 1 / 1 / 3 / 2; }
+  .classCard2 { grid-area: 1 / 2 / 2 / 3; }
+  .classCard3 { grid-area: 2 / 2 / 3 / 3; }
+  .classCard4 { grid-area: 3 / 1 / 4 / 2; }
+  .classCard5 { grid-area: 3 / 2 / 4 / 3; }
+
+  .classesIntro {
+    margin-block-end: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .classesSection {
+    padding-block: 5rem 2rem;
+  }
+
+  .classesIntro {
+    margin-block-end: 2rem;
+  }
+
+  .classesIntro h2 {
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
+  }
+
+  .classesIntro p {
+    max-width: 34rem;
+    margin-inline: auto;
+  }
+
+  .classGrid {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    gap: 0.75rem;
+  }
+
+  .classCard1,
+  .classCard2,
+  .classCard3,
+  .classCard4,
+  .classCard5 {
+    grid-area: auto;
+    min-height: 20rem;
+    border-radius: 3.5rem 0 3.5rem 3.5rem;
+  }
+
+  .classCard1 {
+    min-height: 26rem;
+  }
+}

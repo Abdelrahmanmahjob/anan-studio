@@ -1,0 +1,116 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 100svh;
+  flex-direction: column;
+  overflow: clip;
+  background: var(--color-carbon-base);
+  color: var(--color-text-on-dark);
+}
+
+.backdrop,
+.backdrop::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.backdrop {
+  background-image:
+    linear-gradient(90deg, var(--color-hero-shade-start), var(--color-hero-shade-end)),
+    url("/images/hero-bg.webp");
+  background-position: center, center 44%;
+  background-size: cover;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.backdrop::after {
+  content: "";
+  background:
+    linear-gradient(0deg, var(--color-hero-bottom-shade) 0%, transparent 48%),
+    linear-gradient(180deg, color-mix(in srgb, var(--color-carbon-base) 55%, transparent), transparent 22%);
+}
+
+.bottom {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.25rem, 4.5vh, 3.5rem);
+  padding-block-end: clamp(1rem, 6vh, 4rem);
+  container-type: inline-size;
+}
+
+.categoryLabels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-text-on-dark);
+  font-family: var(--font-mono);
+  font-size: clamp(0.6875rem, 1.2vw, 1rem);
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.categoryLabels span {
+  white-space: nowrap;
+}
+
+.wordmarkWrap {
+  pointer-events: none;
+}
+
+.wordmark {
+  width: 100%;
+  color: var(--color-hero-wordmark);
+  font-family: var(--font-display-en);
+  font-size: 14.2cqw;
+  font-weight: 600;
+  letter-spacing: -0.085em;
+  line-height: 0.8;
+  text-align: center;
+  white-space: nowrap;
+  will-change: transform, opacity;
+}
+
+html[dir="rtl"] .hero {
+  direction: rtl;
+}
+
+html[dir="rtl"] .wordmark {
+  direction: ltr;
+}
+
+@media (max-width: 860px) {
+  .categoryLabels {
+    gap: 0.75rem;
+    font-size: clamp(0.5625rem, 1.8vw, 0.75rem);
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 480px) {
+  .bottom {
+    gap: 1rem;
+    padding-block-end: 1.5rem;
+  }
+
+  .categoryLabels {
+    gap: 0.35rem;
+    font-size: 0.5rem;
+    letter-spacing: 0.05em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop,
+  .wordmark {
+    will-change: auto;
+  }
+}

@@ -1,0 +1,139 @@
+.hero {
+  position: relative;
+  min-height: max(46rem, 100svh);
+  isolation: isolate;
+  overflow: clip;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.imageFrame {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 66.5%;
+  overflow: hidden;
+  border-start-end-radius: 6rem;
+  border-end-start-radius: 6rem;
+  background: var(--color-background-secondary);
+}
+
+.imageMotion,
+.imageShade {
+  position: absolute;
+  inset: 0;
+}
+
+.imageMotion img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.imageShade {
+  background: linear-gradient(
+    125deg,
+    var(--color-hero-shade-start),
+    var(--color-hero-shade-end) 70%
+  );
+  pointer-events: none;
+}
+
+.copyPanel {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 50%;
+  inset-inline-start: 44.5%;
+  width: min(54%, 54rem);
+  padding: clamp(2rem, 5vw, 4.5rem);
+  border-start-start-radius: 5.5rem;
+  border-end-end-radius: 5.5rem;
+  background: var(--color-background-secondary);
+  transform: translateY(-50%);
+}
+
+.eyebrow {
+  margin: 0 0 1.25rem;
+  color: var(--color-brand-accent);
+  font-family: var(--font-design-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.copyPanel h1 {
+  max-width: 13ch;
+  margin: 0;
+  font-family: var(--font-display-en);
+  font-size: clamp(2.25rem, 4vw, 4rem);
+  font-weight: 400;
+  letter-spacing: var(--letter-spacing-wider);
+  line-height: var(--line-height-en-heading);
+  text-transform: uppercase;
+}
+
+.description {
+  max-width: 42rem;
+  margin: 1rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(0.95rem, 1.15vw, 1.1rem);
+  line-height: var(--line-height-en-body);
+}
+
+.hero:dir(rtl) .copyPanel h1 {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: var(--line-height-ar-display);
+}
+
+.hero:dir(rtl) .description {
+  line-height: var(--line-height-ar-body);
+}
+
+@media (max-width: 900px) {
+  .imageFrame {
+    width: 70%;
+  }
+
+  .copyPanel {
+    inset-inline-start: 34%;
+    width: 62%;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 52rem;
+    min-height: max(52rem, 100svh);
+  }
+
+  .imageFrame {
+    inset-inline: 0;
+    width: auto;
+    border-start-end-radius: 0;
+    border-end-start-radius: 0;
+  }
+
+  .imageShade {
+    background: linear-gradient(
+      180deg,
+      var(--color-hero-shade-start) 0%,
+      transparent 35%,
+      var(--color-hero-bottom-shade) 100%
+    );
+  }
+
+  .copyPanel {
+    inset-block: auto 2rem;
+    inset-inline: var(--container-padding);
+    width: auto;
+    padding: clamp(1.5rem, 7vw, 2.5rem);
+    border-start-start-radius: 3.25rem;
+    border-end-end-radius: 3.25rem;
+    transform: none;
+  }
+
+  .copyPanel h1 {
+    max-width: 15ch;
+    font-size: clamp(2rem, 9vw, 3.2rem);
+  }
+}
